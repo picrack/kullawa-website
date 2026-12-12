@@ -234,19 +234,6 @@ function syncEventosHome() {
         heroNext.classList.add('show');
     }
 }
-/* Eventos desde la planilla */
-.evento-badge.cancelado {
-    background: rgba(192, 57, 43, 0.12);
-    color: #C0392B;
-}
-
-.evento-card.cancelado .evento-info h3 {
-    text-decoration: line-through;
-}
-
-.eventos-vacio a {
-    color: #C0392B;
-    font-weight: bold;
 }
 syncEventosHome();
 updateCountdowns();
