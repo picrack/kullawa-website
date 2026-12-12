@@ -4,7 +4,7 @@
 // ============================================================
 
 // 👇 Pega aquí el link CSV publicado de la planilla
-const SHEET_CSV_URL = 'PEGA_AQUI_EL_LINK';
+const SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/1bKdpwv96rMgdVbW3nIJa1Xfrvp9oStKM4m9ShVi6GKE/edit?usp=sharing';
 
 const INSTAGRAM_URL = 'https://www.instagram.com/centro_cultural_kullawa/';
 const MESES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEPT', 'OCT', 'NOV', 'DIC'];
