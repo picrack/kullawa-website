@@ -234,7 +234,7 @@ function syncEventosHome() {
         heroNext.classList.add('show');
     }
 }
-}
+
 syncEventosHome();
 updateCountdowns();
 setInterval(updateCountdowns, 60000);
